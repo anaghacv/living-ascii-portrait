@@ -57,8 +57,7 @@ Keep the scripts in this order in `index.html`:
 
 ## License
 
-No license has been specified. Add a license file if you want to define how others may use, modify, or distribute this project.
-
+No license has been specified.
 ## Credits
 
 Created as a creative coding experiment exploring the intersection of programming and digital art.
